@@ -27,7 +27,7 @@ function SourcesSlide({ currentPath, navigate }: SlideProps) {
             <br />
             ChatGPT
             <br />
-            Codex.ai
+            Codex
           </p>
         </section>
         <section className="border-2 border-[#8f4f35]/70 bg-[#f8ecd8]/75 p-6">
